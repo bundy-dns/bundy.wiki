@@ -2,5 +2,6 @@
 
 ## Installation and Setup
  * Debian Linux
+ * Fedora Linux
  * RedHat/CentOS Linux
  * MacOS X 10.x
