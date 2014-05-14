@@ -1,8 +1,8 @@
 #  Installation instructions for Debian Linux
 
-The following description applies to bundy-1.2.0 version installed on "Stable" Debian 7.0 GNU/Linux, codenamed "Wheezy".
+The following description applies to Bundy 1.2.0 version installed on "Stable" Debian 7.0 GNU/Linux, codenamed "Wheezy".
 
-1. Install necessary dependencies.
+## Install necessary dependencies.
 
 All required dependencies are available as Debian packages, so their installation is easy: 
 
@@ -10,7 +10,7 @@ All required dependencies are available as Debian packages, so their installatio
     $ sudo apt-get libbotan1.10-dev libbz2-dev libgmp3-dev bzip2 make libboost-dev pkg-config
     $ sudo apt-get libsqlite3-dev sqlite3  liblog4cplus-dev python-setproctitle
  
-2. Bundy Compilation and installation
+## Bundy Compilation and installation
 
 Once those steps are completed, you should be ready for Bundy compilation and installation:
  
