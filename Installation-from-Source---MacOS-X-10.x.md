@@ -17,23 +17,6 @@ Install HomeBrew as shown in its top web page:
 
     % ruby -e "$(curl -fsSkL raw.github.com/mxcl/homebrew/go)"
 
-### Shortcut: install Bundy from HomeBrew formula.
-
-The easiest (in terms of the number of commands you need to type) way to install Bundy would be to use the experimental HomeBrew formula I've created. You'll only need to invoke one command (and wait for a while):
-
-% brew install https://raw.github.com/jinmei/homebrew/bundy/Library/Formula/bundy.rb
-
-If this succeeds, you're all set; go to Section 4 below to run Bundy.
-
-Some additional notes in case you are interested or need trouble shooting:
-
-Previous versions of HomeBrew had an issue in its python3 formula that caused a run time failure for Bundy; the latest version as of February 23, 2013 does not have this issue. To confirm, perform the following simple check:
-
-    % python3 -c 'import sqlite3'
-
-If this succeeds (without any output), your python3 does not have this issue and should work for Bundy. If it fails with an error message about _sqlite3.so, you'll need to update HomeBrew and reinstall python3.
-
-Likewise, previous versions of HomeBrew required X11 to build python3; it's not the case any more. If you fail to install python3 for this reason, make sure you install a sufficiently new version of HomeBrew. 
 
 ## Install necessary dependencies.
 
