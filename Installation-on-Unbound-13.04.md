@@ -12,18 +12,23 @@ Reboot the system after updating packages.
 Install dependencies necessary to compile Bundy:
 
 Install tools required during compile
+
     # sudo apt-get install libtool automake
 
 Install dependency libraries (development packages)
+
     # sudo apt-get install python3-dev libsqlite3-dev libbotan1.10-dev liblog4cplus-dev libgtest-dev libboost-dev
 
 Install dependencies required for manpages (optional)
+
     # sudo apt-get install xsltproc docbook docbook-xsl elinks
 
 Install header files for DHCP (optional - only if you plan to run DHCP/Kea)
+
     # sudo apt-get install libmysql++-dev
 
 Install some other useful tools to use with the Bundy codebase (these are optional)
+
     # sudo apt-get install sqlite3 valgrind ccache
 
 We are now ready to get and compile Bundy:
