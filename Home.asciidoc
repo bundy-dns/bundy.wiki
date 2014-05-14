@@ -1,3 +1,4 @@
 # Bundy 
 
 ## Installation and Setup
+ * Debian Linux
