@@ -2,3 +2,4 @@
 
 ## Installation and Setup
  * Debian Linux
+ * MacOS X 10.x
