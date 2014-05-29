@@ -1,6 +1,6 @@
 #  Installation instructions for Debian Linux
 
-The following description applies to Bundy 1.2.0 version installed on "Stable" Debian 7.0 GNU/Linux, codenamed "Wheezy".
+The following description applies to Bundy github from May 2014 (should work with later versions as well) installed on "Stable" Debian 7.0 GNU/Linux, codenamed "Wheezy".
 
 ## Install necessary dependencies.
 
