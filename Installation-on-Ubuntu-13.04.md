@@ -13,7 +13,7 @@ Install dependencies necessary to compile Bundy:
 
 Install tools required during compile
 
-    # sudo apt-get install libtool automake git
+    # sudo apt-get install libtool automake git build-essential
 
 Install dependency libraries (development packages)
 
