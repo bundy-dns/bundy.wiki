@@ -17,7 +17,7 @@ Install tools required during compile
 
 Install dependency libraries (development packages)
 
-    # sudo apt-get install python3-dev libsqlite3-dev libbotan1.10-dev liblog4cplus-dev libgtest-dev libboost-dev
+    # sudo apt-get install python3-dev libsqlite3-dev libbotan1.10-dev liblog4cplus-dev libgtest-dev libboost-dev python-setproctitle libssl-dev
 
 Install dependencies required for manpages (optional)
 
