@@ -1,6 +1,6 @@
-# System notes for Ubuntu 13.04 ("Raring Ringtail")
+# System notes for Ubuntu 16.10
 
-Install Ubuntu 13.04. 
+Install Ubuntu 16.10
 
 Update your system:
 
