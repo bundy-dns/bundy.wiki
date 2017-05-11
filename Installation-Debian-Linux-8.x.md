@@ -8,7 +8,7 @@ All required dependencies are available as Debian packages, so their installatio
 
     $ sudo apt-get install git g++ python3 python3-dev autoconf automake
     $ sudo apt-get install libbotan1.10-dev libbz2-dev libgmp3-dev bzip2 make libboost-dev pkg-config
-    $ sudo apt-get install libsqlite3-dev sqlite3  liblog4cplus-dev python3-setproctitle libtool
+    $ sudo apt-get install libsqlite3-dev sqlite3  liblog4cplus-dev python3-setproctitle libtool libtool-bin
  
 ## Bundy Compilation and installation
 
